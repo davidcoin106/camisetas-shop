@@ -19,7 +19,14 @@
   <main class="principal">
     <h2>Acceso administrador</h2>
 
-    <!-- ERRORES -->
+       <!-- HU11: aviso si las credenciales son incorrectas -->
+       <% if (listaErrores.length > 0) { %>
+        <ul class="error-list">
+          <% listaErrores.forEach(error => { %>
+            <li><%= error %></li>
+          <% }) %>
+        </ul>
+      <% } %>
 
     <form action="/login" method="POST" class="formulario">
       <label for="usuario">Usuario</label>
