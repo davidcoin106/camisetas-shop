@@ -40,3 +40,32 @@
         grid-template-columns: 1fr 1fr;
     }
 }
+
+/* Sobre nosotros: texto a la izquierda e imagen a la derecha */
+@media (min-width: 700px) {
+    .sobre {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "titulo imagen"
+            "texto imagen"
+            "alumno alumno";
+        gap: 1rem 2rem;
+
+        h2 {
+            grid-area: titulo;
+        }
+
+        p {
+            grid-area: texto;
+        }
+
+        img {
+            grid-area: imagen;
+        }
+
+        .alumno {
+            grid-area: alumno;
+        }
+    }
+}
