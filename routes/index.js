@@ -1,6 +1,8 @@
 var express = require('express');
 var router = express.Router();
 var datos = require('../data/jsonStoreSync');
+var Auth = require('../middleware/auth');
+
 
 // HU1: inicio con las camisetas en oferta
 router.get('/', function (req, res, next) {
@@ -60,8 +62,8 @@ router.get('/logout', function (req, res, next) {
   });
 });
 
-// HU13 y HU14: eliminar camiseta y volver al inicio
-router.post('/camiseta/:id/borrar', function (req, res, next) {
+// HU13, HU14 y HU15: eliminar camiseta (solo admin) y volver al inicio
+router.post('/camiseta/:id/borrar', Auth, function (req, res, next) {
   datos.remove(req.params.id);
   res.redirect('/');
 });
