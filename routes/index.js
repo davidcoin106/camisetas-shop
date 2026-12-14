@@ -28,4 +28,9 @@ router.get('/camiseta/:id', function (req, res, next) {
   res.render('camiseta', { camiseta });
 });
 
+// HU8: página sobre nosotros
+router.get('/sobre-nosotros', function (req, res, next) {
+  res.render('sobre-nosotros');
+});
+
 module.exports = router;
