@@ -5,7 +5,7 @@
       <ul>
         <li><a href="/">Inicio</a></li>
         <% estilos.forEach(estilo => { %>
-          <li><a href="/estilo/<%= estilo %>"><%= estilo %></a></li>
+          <li><a href="/estilo/<%= estilo %>" class="estilo"><%= estilo %></a></li>
         <% }) %>
         <li><a href="/sobre-nosotros">Sobre nosotros</a></li>
         <% if (session && session.logged) { %>

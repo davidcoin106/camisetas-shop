@@ -1,3 +1,4 @@
+/* Ficha de camiseta */
 .ficha {
     display: flex;
     flex-direction: column;
@@ -23,41 +24,46 @@
     }
 }
 
+/* Sobre nosotros */
 .sobre img {
     width: 100%;
-    max-width: 600px;
 }
 
 .alumno {
     margin-top: 1rem;
     padding: 1rem;
-    border: 1px solid var(--color_gris_oscuro);
+    border: 1px dashed var(--color_gris_oscuro);
+    border-radius: var(--radio);
+
+    .nombre {
+        font-weight: bold;
+    }
 }
 
+/* Pantallas de 700px o más */
 @media (min-width: 700px) {
     .ficha {
         display: grid;
         grid-template-columns: 1fr 1fr;
     }
-}
 
-/* Sobre nosotros: texto a la izquierda e imagen a la derecha */
-@media (min-width: 700px) {
     .sobre {
         display: grid;
         grid-template-columns: 1fr 1fr;
         grid-template-areas:
-            "titulo imagen"
+            "titulo titulo"
             "texto imagen"
             "alumno alumno";
         gap: 1rem 2rem;
+        align-items: start;
 
         h2 {
             grid-area: titulo;
         }
 
-        p {
+        > p {
             grid-area: texto;
+            margin: 0;
         }
 
         img {

@@ -81,3 +81,8 @@ button,
         }
     }
 }
+
+/* Solo los estilos del menú con mayúscula inicial */
+.estilo {
+    text-transform: capitalize;
+}
