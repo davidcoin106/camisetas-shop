@@ -38,4 +38,20 @@ router.get('/sobre-nosotros', function (req, res, next) {
   res.render('sobre-nosotros');
 });
 
+// HU10: formulario de login
+router.get('/login', function (req, res, next) {
+  res.render('login');
+});
+
+// HU10 y HU11: comprobar usuario y contraseña
+router.post('/login', function (req, res, next) {
+  if (req.body.usuario === 'admin' && req.body.password === 'admin') {
+    req.session.logged = true;
+    res.redirect('/');
+  } else {
+    res.render('login', { errores: ['Credenciales incorrectas'] });
+  }
+});
+
+
 module.exports = router;
