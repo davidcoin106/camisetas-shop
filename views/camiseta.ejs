@@ -38,7 +38,12 @@
         <!-- HU5: descripción con HTML (negritas y listas) -->
         <h2>Descripción</h2>
         <div><%- camiseta.descripcion %></div>
-        <!-- BORRAR -->
+        <!-- HU13: botón solo visible para el administrador -->
+        <% if (session && session.logged) { %>
+            <form action="/camiseta/<%= camiseta.id %>/borrar" method="POST">
+              <button type="submit">Eliminar camiseta</button>
+            </form>
+          <% } %>
       </div>
 
     </article>

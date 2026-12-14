@@ -60,4 +60,10 @@ router.get('/logout', function (req, res, next) {
   });
 });
 
+// HU13 y HU14: eliminar camiseta y volver al inicio
+router.post('/camiseta/:id/borrar', function (req, res, next) {
+  datos.remove(req.params.id);
+  res.redirect('/');
+});
+
 module.exports = router;
