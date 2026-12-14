@@ -17,7 +17,12 @@
 
       <figure>
         <img id="imagen-principal" src="<%= camiseta.imagenes[0] %>" alt="<%= camiseta.nombre %>">
-        <!-- MINIATURAS -->
+                <!-- HU6: miniaturas que cambian la imagen principal -->
+                <div class="miniaturas">
+                    <% camiseta.imagenes.forEach(imagen => { %>
+                      <img class="miniatura" src="<%= imagen %>" alt="Miniatura de <%= camiseta.nombre %>">
+                    <% }) %>
+                  </div>
       </figure>
 
       <!-- HU4: datos de la camiseta -->

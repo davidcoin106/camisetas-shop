@@ -12,3 +12,13 @@ filtroColor?.addEventListener("change", () => {
         }
     });
 });
+
+
+// HU6: cambiar la imagen principal al pulsar una miniatura
+const imagenPrincipal = document.querySelector("#imagen-principal");
+
+document.querySelectorAll(".miniatura").forEach(miniatura => {
+    miniatura.addEventListener("click", () => {
+        imagenPrincipal.src = miniatura.src;
+    });
+});
