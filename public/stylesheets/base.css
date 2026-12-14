@@ -86,3 +86,14 @@ button,
 .estilo {
     text-transform: capitalize;
 }
+
+/* Sección del menú seleccionada */
+header.header a.activo {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Datos del alumno del pie en negrita */
+.datos-alumno {
+    font-weight: bold;
+}

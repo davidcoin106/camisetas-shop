@@ -90,21 +90,6 @@
     ]
   },
   {
-    "id": 8,
-    "nombre": "Camiseta Graffiti",
-    "precio": 31.5,
-    "talla": "L",
-    "estilo": "urbana",
-    "color": "rojo",
-    "oferta": true,
-    "descripcion": "<p>Arte urbano que se puede llevar puesto: un diseño <strong>llamativo y único</strong>.</p><ul><li>Estampado graffiti de tinta ecológica</li><li>Algodón 100% de gramaje medio</li><li>Cuello reforzado y costuras dobles</li></ul><p><em>Cada tirada está numerada.</em></p>",
-    "imagenes": [
-      "https://picsum.photos/seed/camiseta8-1/600/600",
-      "https://picsum.photos/seed/camiseta8-2/600/600",
-      "https://picsum.photos/seed/camiseta8-3/600/600"
-    ]
-  },
-  {
     "id": 9,
     "nombre": "Camiseta Algodón Suave",
     "precio": 29.95,

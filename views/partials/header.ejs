@@ -1,18 +1,18 @@
 <!-- Cabecera con el nombre de la tienda y el menú -->
 <header class="header">
-    <h1>CamisetasShop</h1>
-    <nav class="menu">
-      <ul>
-        <li><a href="/">Inicio</a></li>
-        <% estilos.forEach(estilo => { %>
-          <li><a href="/estilo/<%= estilo %>" class="estilo"><%= estilo %></a></li>
-        <% }) %>
-        <li><a href="/sobre-nosotros">Sobre nosotros</a></li>
-        <% if (session && session.logged) { %>
-          <li><a href="/logout">Logout</a></li>
-        <% } else { %>
-          <li><a href="/login">Login</a></li>
-        <% } %>
-      </ul>
-    </nav>
-  </header>
+  <h1>CamisetasShop</h1>
+  <nav class="menu">
+    <ul>
+      <li><a href="/" class="<%= ruta === '/' ? 'activo' : '' %>">Inicio</a></li>
+      <% estilos.forEach(estilo => { %>
+        <li><a href="/estilo/<%= estilo %>" class="estilo <%= ruta === '/estilo/' + estilo ? 'activo' : '' %>"><%= estilo %></a></li>
+      <% }) %>
+      <li><a href="/sobre-nosotros" class="<%= ruta === '/sobre-nosotros' ? 'activo' : '' %>">Sobre nosotros</a></li>
+      <% if (session && session.logged) { %>
+        <li><a href="/logout">Logout</a></li>
+      <% } else { %>
+        <li><a href="/login" class="<%= ruta === '/login' ? 'activo' : '' %>">Login</a></li>
+      <% } %>
+    </ul>
+  </nav>
+</header>

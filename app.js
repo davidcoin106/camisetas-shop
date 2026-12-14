@@ -30,6 +30,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.use(function (req, res, next) {
   res.locals.session = req.session;
   res.locals.estilos = datos.getDistinct('estilo');
+  res.locals.ruta = req.path;
   next();
 });
 
