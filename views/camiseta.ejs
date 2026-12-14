@@ -33,7 +33,8 @@
         <% } %>
         <p><%= camiseta.precio %> €</p>
         <p>Talla: <%= camiseta.talla %> · Color: <%= camiseta.color %></p>
-        <p>Estilo: <%= camiseta.estilo %></p>
+        <!-- HU7: enlace al listado de su estilo -->
+        <p>Estilo: <a href="/estilo/<%= camiseta.estilo %>"><%= camiseta.estilo %></a></p>
         <!-- HU5: descripción con HTML (negritas y listas) -->
         <h2>Descripción</h2>
         <div><%- camiseta.descripcion %></div>
