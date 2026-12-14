@@ -8,4 +8,18 @@ router.get('/', function (req, res, next) {
   res.render('index', { camisetas });
 });
 
+// HU2 y HU3: camisetas de un estilo
+router.get('/estilo/:estilo', function (req, res, next) {
+  const estilo = req.params.estilo;
+  const camisetas = datos.getByEstilo(estilo);
+  // HU9: el estilo no existe
+  if (camisetas.length === 0) {
+    res.status(404);
+    res.render('error', { message: 'El estilo "' + estilo + '" no existe' });
+    return;
+  }
+  const colores = new Set(camisetas.map(camiseta => camiseta.color));
+  res.render('estilo', { camisetas, estilo, colores });
+});
+
 module.exports = router;

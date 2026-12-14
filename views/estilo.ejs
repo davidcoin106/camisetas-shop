@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estilo <%= estilo %> · CamisetasShop</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+
+<body>
+  <%- include("partials/header") %>
+
+  <!-- Contenido principal: camisetas de un estilo -->
+  <main class="principal">
+    <h2>Estilo <%= estilo %></h2>
+
+    <!-- HU3: filtro con los colores de este estilo -->
+    <label for="filtro-color">Color:</label>
+    <select id="filtro-color">
+      <option value="">Todos los colores</option>
+      <% colores.forEach(color => { %>
+        <option value="<%= color %>"><%= color %></option>
+      <% }) %>
+    </select>
+
+    <section class="rejilla">
+      <% camisetas.forEach(camiseta => { %>
+        <%- include("partials/tarjeta", { camiseta }) %>
+      <% }) %>
+    </section>
+  </main>
+
+  <%- include("partials/footer") %>
+  <script src="/javascripts/app.js"></script>
+</body>
+
+</html>
