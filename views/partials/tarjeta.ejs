@@ -1,0 +1,10 @@
+<!-- Tarjeta de una camiseta -->
+<article class="tarjeta" data-color="<%= camiseta.color %>">
+    <img src="<%= camiseta.imagenes[0] %>" alt="<%= camiseta.nombre %>">
+    <% if (camiseta.oferta) { %>
+      <span class="oferta">Oferta</span>
+    <% } %>
+    <h2><%= camiseta.nombre %></h2>
+    <p><%= camiseta.precio %> €</p>
+    <a href="/camiseta/<%= camiseta.id %>" class="boton">Ver detalle</a>
+  </article>

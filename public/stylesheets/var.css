@@ -1,0 +1,9 @@
+:root {
+    --color_fondo: #fff;
+    --color_texto: #333;
+    --color_gris: #ddd;
+    --color_gris_oscuro: #6c6c6c;
+    --ancho_pagina: 1200px;
+    --tipo_fuente: sans-serif;
+    --radio: 8px;
+}
