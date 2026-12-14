@@ -22,4 +22,10 @@ router.get('/estilo/:estilo', function (req, res, next) {
   res.render('estilo', { camisetas, estilo, colores });
 });
 
+// HU4: ficha de una camiseta
+router.get('/camiseta/:id', function (req, res, next) {
+  const camiseta = datos.getById(req.params.id);
+  res.render('camiseta', { camiseta });
+});
+
 module.exports = router;

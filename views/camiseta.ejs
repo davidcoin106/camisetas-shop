@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= camiseta.nombre %> · CamisetasShop</title>
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+
+<body>
+  <%- include("partials/header") %>
+
+  <!-- Contenido principal: ficha de la camiseta -->
+  <main class="principal">
+    <article class="ficha">
+
+      <figure>
+        <img id="imagen-principal" src="<%= camiseta.imagenes[0] %>" alt="<%= camiseta.nombre %>">
+        <!-- MINIATURAS -->
+      </figure>
+
+      <!-- HU4: datos de la camiseta -->
+      <div>
+        <h2><%= camiseta.nombre %></h2>
+        <% if (camiseta.oferta) { %>
+          <span class="oferta">Oferta</span>
+        <% } %>
+        <p><%= camiseta.precio %> €</p>
+        <p>Talla: <%= camiseta.talla %> · Color: <%= camiseta.color %></p>
+        <p>Estilo: <%= camiseta.estilo %></p>
+        <!-- DESCRIPCION -->
+        <!-- BORRAR -->
+      </div>
+
+    </article>
+  </main>
+
+  <%- include("partials/footer") %>
+  <script src="/javascripts/app.js"></script>
+</body>
+
+</html>
