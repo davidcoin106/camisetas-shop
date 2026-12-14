@@ -22,9 +22,14 @@ router.get('/estilo/:estilo', function (req, res, next) {
   res.render('estilo', { camisetas, estilo, colores });
 });
 
-// HU4: ficha de una camiseta
+// HU4 y HU9: ficha de una camiseta (error si no existe)
 router.get('/camiseta/:id', function (req, res, next) {
   const camiseta = datos.getById(req.params.id);
+  if (!camiseta) {
+    res.status(404);
+    res.render('error', { message: 'La camiseta que buscas no existe' });
+    return;
+  }
   res.render('camiseta', { camiseta });
 });
 
