@@ -53,5 +53,11 @@ router.post('/login', function (req, res, next) {
   }
 });
 
+// HU12: cerrar sesión
+router.get('/logout', function (req, res, next) {
+  req.session.destroy(function () {
+    res.redirect('/');
+  });
+});
 
 module.exports = router;
